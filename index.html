@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Fraunces:wght@700&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: hsl(30, 38%, 92%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 10px;
+    }
+
+    .perfume-content{
+      background-color: hsl(0, 0%, 100%);
+      border-radius: 10px;
+      max-width: 343px;
+      margin: 20px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .card-content{
+      padding: 30px;
+    }
+
+    .brand{
+      color: hsl(228, 12%, 48%);
+      font-size: 14px;
+      margin-bottom: 20px;
+      letter-spacing: 5px;
+
+    }
+
+    .product-name{
+      color: hsl(212, 21%, 14%);
+      font-weight: 700;
+      font-size: 32px;
+      font-family: 'Fraunces', serif;
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+
+    .product-description{
+      color: hsl(228, 12%, 48%);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .prices {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin: 20px 0;
+    }
+
+    .cost {
+      color: hsl(158, 36%, 37%);
+      font-size: 32px;
+      font-weight: 700;
+      font-family: 'Fraunces', serif;
+    }
+
+    .discount {
+      color: hsl(228, 12%, 48%);
+      text-decoration: line-through;
+    }
+
+    button{
+      background-color: hsl(158, 36%, 37%);
+      color: white;
+      padding: 15px;
+      width: 100%;
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      justify-content: center;
+      align-items: center;
+    }
+
+    button:hover {
+      background-color: hsl(158, 42%, 18%);
+    }
+
+    .attribution{
+      font-size: 12px;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="perfume-content">
+    <img src="./images/image-product-mobile.jpg" alt="product">
+    <div class="card-content">
+      <h2 class="brand">PERFUME</h2>
+      <h1 class="product-name">Gabrielle Essence Eau De Parfum</h1>
+      <p class="product-description">A floral, solar and voluptuous interpretation composed by Olivier Polge,
+  Perfumer-Creator for the House of CHANEL.</p>
+  <div class="prices">
+    <span class="cost">$149.99</span>
+    <span class="discount">$169.99</span>
+
+  </div>
+       <button><svg width="15" height="16" xmlns="http://www.w3.org/2000/svg"><path d="M14.383 10.388a2.397 2.397 0 0 0-1.518-2.222l1.494-5.593a.8.8 0 0 0-.144-.695.8.8 0 0 0-.631-.28H2.637L2.373.591A.8.8 0 0 0 1.598 0H
+        0v1.598h.983l1.982 7.4a.8.8 0 0 0 .799.59h8.222a.8.8 0 0 1 0 1.599H1.598a.8.8 0 1 0 0 1.598h.943a2.397 2.397 0 1 0 4.507 0h1.885a2.397 2.397 0 1 0 4.331-.376 2.397 2.397 0 0 0 1.12-2.021ZM11.26 7.99H4.39
+        5L3.068 3.196h9.477L11.26 7.991Zm-6.465 6.392a.8.8 0 1 1 0-1.598.8.8 0 0 1 0 1.598Zm6.393 0a.8.8 0 1 1 0-1.598.8.8 0 0 1 0 1.598Z" fill="#FFF"/></svg>
+        Add to Cart
+      </button>
+
+    </div>
+  </div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="#">Ka Fong Leong</a>.
+  </div>
+</body>
+</html>
